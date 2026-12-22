@@ -56,3 +56,8 @@ Nimx is tested only against the latest devel version of Nim compiler. Before rep
 ## Reference
 
 See [the docs](./doc) for more information.
+
+## License
+
+This project is licensed under the MIT + NO AI License (MITNC-1.0-AI). MIT-style terms apply to all people and organizations EXCEPT any AI company, AI research organization, AI model provider, or any AI system/model/pipeline/service. Use, copying, modification, distribution, or inclusion of this code by AI companies or AI systems is prohibited; see [LICENSE](./LICENSE).
+

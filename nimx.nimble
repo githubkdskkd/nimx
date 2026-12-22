@@ -3,7 +3,7 @@
 version     = "0.3"
 author      = "Yuriy Glukhov"
 description = "GUI framework"
-license     = "MIT"
+license     = "SEE LICENSE IN LICENSE"
 
 # Directory configuration
 installDirs = @["nimx", "assets"]
